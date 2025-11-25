@@ -1,0 +1,15 @@
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\obj\Debug\net10.0\simple-class.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\obj\Debug\net10.0\simple-class.AssemblyInfoInputs.cache
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\obj\Debug\net10.0\simple-class.AssemblyInfo.cs
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\obj\Debug\net10.0\simple-class.csproj.CoreCompileInputs.cache
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\obj\Debug\net10.0\simple-class.sourcelink.json
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\bin\Debug\net10.0\simple-class.exe
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\bin\Debug\net10.0\simple-class.deps.json
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\bin\Debug\net10.0\simple-class.runtimeconfig.json
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\bin\Debug\net10.0\simple-class.dll
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\bin\Debug\net10.0\simple-class.pdb
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\obj\Debug\net10.0\simple-class.dll
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\obj\Debug\net10.0\refint\simple-class.dll
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\obj\Debug\net10.0\simple-class.pdb
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\obj\Debug\net10.0\simple-class.genruntimeconfig.cache
+C:\Users\luukk\Documents\C-Sharp-Practing\simple-class\obj\Debug\net10.0\ref\simple-class.dll
